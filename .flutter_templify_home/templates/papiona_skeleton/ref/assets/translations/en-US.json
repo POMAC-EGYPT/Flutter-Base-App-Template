@@ -1,0 +1,10 @@
+{
+  "app": {
+    "title": "Skeleton App"
+  },
+  "home": {
+    "title": "Home",
+    "subtitle": "Ready to add your first feature."
+  }
+}
+

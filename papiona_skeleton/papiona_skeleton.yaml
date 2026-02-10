@@ -1,0 +1,77 @@
+# Papiona Skeleton Template for flutter_templify
+name: "papiona_skeleton"
+version: "0.1.0"
+description: "Papiona team Flutter skeleton (no business features), ready to extend."
+
+# Note: flutter_templify currently passes platforms as repeated --platforms flags.
+# Keep this list small/standard to avoid surprises.
+platforms:
+  - android
+  - ios
+
+isPackage: false
+
+structure:
+  # Root config
+  README.md: "./ref/README.md"
+  analysis_options.yaml: "./ref/analysis_options.yaml"
+  pubspec.yaml: "./ref/pubspec.yaml"
+
+  # Assets
+  assets/:
+    translations/:
+      en-US.json: "./ref/assets/translations/en-US.json"
+      ar-SA.json: "./ref/assets/translations/ar-SA.json"
+    images/:
+      svgs/:
+        .gitkeep: "./ref/assets/images/svgs/.gitkeep"
+      pngs/:
+        .gitkeep: "./ref/assets/images/pngs/.gitkeep"
+      gifs/:
+        .gitkeep: "./ref/assets/images/gifs/.gitkeep"
+
+  # App code
+  lib/:
+    main.dart: "./ref/lib/main.dart"
+    config_app.dart: "./ref/lib/config_app.dart"
+    app/:
+      app.dart: "./ref/lib/app/app.dart"
+
+    core/:
+      network/:
+        api_config.dart: "./ref/lib/core/network/api_config.dart"
+        core_dio_client.dart: "./ref/lib/core/network/core_dio_client.dart"
+        dio_providers.dart: "./ref/lib/core/network/dio_providers.dart"
+        network.dart: "./ref/lib/core/network/network.dart"
+      routing/:
+        app_router.dart: "./ref/lib/core/routing/app_router.dart"
+        route_paths.dart: "./ref/lib/core/routing/route_paths.dart"
+      theme/:
+        app_theme.dart: "./ref/lib/core/theme/app_theme.dart"
+      utils/:
+        localization_util.dart: "./ref/lib/core/utils/localization_util.dart"
+
+    features/:
+      home/:
+        presentation/:
+          screens/:
+            home_screen.dart: "./ref/lib/features/home/presentation/screens/home_screen.dart"
+      _feature_template/:
+        README.md: "./ref/lib/features/_feature_template/README.md"
+        data_layer/:
+          data_sources/:
+          repositories/:
+          models/:
+        domain/:
+          entities/:
+          repositories/:
+          use_cases/:
+        presentation/:
+          screens/:
+          view_models/:
+          widgets/:
+
+custom_commands:
+  - "flutter pub get"
+  - "dart format ."
+
